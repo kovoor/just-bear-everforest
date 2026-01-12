@@ -1,0 +1,970 @@
+/*
+ * Just Bear Everforest - An Obsidian Theme
+ *
+ * A dark theme inspired by Bear App's Everforest Dark theme.
+ * Originally ported from Everforest Spruce color palette.
+ *
+ * Author: Jake Kovoor
+ * License: MIT
+ * GitHub: https://github.com/kovoor/just-bear-everforest
+ */
+
+.theme-dark {
+  /* Background colors - Exact Bear colors */
+  --background-primary: #1e2326;
+  --background-primary-alt: #1e2326;
+  --background-secondary: #1e2326;
+  --background-secondary-alt: #1a1f22;
+  --background-modifier-border: #3d484d;
+
+  /* Text colors - Exact Bear colors */
+  --text-normal: #d3c6aa;
+  --text-muted: #859289;
+  --text-faint: #5a6368;
+
+  /* List bullet color override */
+  --list-marker-color: #e67e80;
+  --list-marker-color-hover: #f08a8c;
+
+  /* Accent colors - warm yellow/gold like Bear */
+  --text-accent: #dbbc7f;
+  --text-accent-hover: #e5c890;
+  --interactive-accent: #dbbc7f;
+  --interactive-accent-hover: #e5c890;
+
+  /* Link colors - coral/red like list markers */
+  --link-color: #e67e80;
+  --link-color-hover: #f08a8c;
+  --link-external-color: #e67e80;
+
+  /* Selection and highlights */
+  --text-selection: #3d4f5c;
+  --text-highlight-bg: #4a555b;
+
+  /* UI colors */
+  --background-modifier-hover: #272e33;
+  --background-modifier-active-hover: #2f383e;
+  --background-modifier-border-hover: #4a555b;
+  --background-modifier-border-focus: #5a6368;
+
+  /* Sidebar */
+  --background-modifier-cover: rgba(30, 35, 38, 0.8);
+  --titlebar-background: #1e2326;
+  --titlebar-background-focused: #1e2326;
+
+  /* Status bar */
+  --status-bar-background: #1e2326;
+
+  /* Code */
+  --code-background: #1a1f22;
+  --code-normal: #a7c080;
+
+  /* Tags */
+  --tag-background: #3d484d;
+  --tag-background-hover: #4a555b;
+
+  /* Checkboxes */
+  --checkbox-color: #859289;
+  --checkbox-color-hover: #a7c080;
+  --checkbox-border-color: #5a6368;
+
+  /* Misc */
+  --blockquote-border-color: #e67e80;
+  --divider-color: #3d484d;
+  --table-header-background: #343f44;
+  --table-row-alt-background: #1a1f22;
+}
+
+/* Headings - Exact Bear title/header color #DBBC7F */
+.markdown-preview-view h1,
+.markdown-preview-view h2,
+.markdown-preview-view h3,
+.markdown-preview-view h4,
+.markdown-preview-view h5,
+.markdown-preview-view h6,
+.cm-header-1,
+.cm-header-2,
+.cm-header-3,
+.cm-header-4,
+.cm-header-5,
+.cm-header-6 {
+  color: #dbbc7f !important;
+  font-weight: 700;
+}
+
+/* Heading spacing - EXTREME space below like Bear - FORCE with !important */
+.markdown-preview-view h1,
+.markdown-rendered h1,
+h1 {
+  color: #dbbc7f !important;
+  margin-bottom: 1em !important;
+  margin-top: 3.5em !important;
+  padding-bottom: 2em !important;
+  line-height: 1.3 !important;
+  display: block !important;
+}
+
+.markdown-preview-view h2,
+.markdown-rendered h2,
+h2 {
+  color: #dbbc7f !important;
+  margin-bottom: 1em !important;
+  margin-top: 3em !important;
+  padding-bottom: 1.5em !important;
+  line-height: 1.3 !important;
+  display: block !important;
+}
+
+.markdown-preview-view h3,
+.markdown-rendered h3,
+h3 {
+  color: #dbbc7f !important;
+  margin-bottom: 0.8em !important;
+  margin-top: 2.5em !important;
+  padding-bottom: 1.2em !important;
+  line-height: 1.3 !important;
+  display: block !important;
+}
+
+.markdown-preview-view h4,
+.markdown-preview-view h5,
+.markdown-preview-view h6,
+.markdown-rendered h4,
+.markdown-rendered h5,
+.markdown-rendered h6,
+h4, h5, h6 {
+  color: #dbbc7f !important;
+  margin-bottom: 0.5em !important;
+  margin-top: 2.2em !important;
+  padding-bottom: 1em !important;
+  line-height: 1.3 !important;
+  display: block !important;
+}
+
+/* Force LARGE spacing on elements that come after headings */
+.markdown-preview-view h1 + ul,
+.markdown-preview-view h1 + ol,
+.markdown-preview-view h1 + p,
+.markdown-preview-view h1 + div,
+.markdown-rendered h1 + ul,
+.markdown-rendered h1 + ol,
+.markdown-rendered h1 + p {
+  margin-top: 1.5em !important;
+  padding-top: 0.5em !important;
+}
+
+.markdown-preview-view h2 + ul,
+.markdown-preview-view h2 + ol,
+.markdown-preview-view h2 + p,
+.markdown-preview-view h2 + div,
+.markdown-rendered h2 + ul,
+.markdown-rendered h2 + ol,
+.markdown-rendered h2 + p {
+  margin-top: 1.2em !important;
+  padding-top: 0.5em !important;
+}
+
+.markdown-preview-view h3 + ul,
+.markdown-preview-view h3 + ol,
+.markdown-preview-view h3 + p,
+.markdown-preview-view h3 + div,
+.markdown-rendered h3 + ul,
+.markdown-rendered h3 + ol,
+.markdown-rendered h3 + p {
+  margin-top: 1em !important;
+  padding-top: 0.5em !important;
+}
+
+.markdown-preview-view h4 + ul,
+.markdown-preview-view h4 + ol,
+.markdown-preview-view h4 + p,
+.markdown-preview-view h5 + ul,
+.markdown-preview-view h5 + ol,
+.markdown-preview-view h5 + p,
+.markdown-preview-view h6 + ul,
+.markdown-preview-view h6 + ol,
+.markdown-preview-view h6 + p,
+.markdown-rendered h4 + ul,
+.markdown-rendered h4 + ol,
+.markdown-rendered h4 + p,
+.markdown-rendered h5 + ul,
+.markdown-rendered h5 + ol,
+.markdown-rendered h5 + p,
+.markdown-rendered h6 + ul,
+.markdown-rendered h6 + ol,
+.markdown-rendered h6 + p {
+  margin-top: 0.8em !important;
+  padding-top: 0.5em !important;
+}
+
+/* Bold text - same color as normal text but MAXIMUM weight like Bear */
+.markdown-preview-view strong,
+.cm-strong,
+strong,
+b {
+  color: #d3c6aa !important;
+  font-weight: 900 !important;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  font-synthesis: weight;
+  letter-spacing: -0.01em;
+}
+
+/* Bold text INSIDE headings should stay gold - MUST override general bold */
+.markdown-preview-view h1 strong,
+.markdown-preview-view h2 strong,
+.markdown-preview-view h3 strong,
+.markdown-preview-view h4 strong,
+.markdown-preview-view h5 strong,
+.markdown-preview-view h6 strong,
+.markdown-rendered h1 strong,
+.markdown-rendered h2 strong,
+.markdown-rendered h3 strong,
+.markdown-rendered h4 strong,
+.markdown-rendered h5 strong,
+.markdown-rendered h6 strong,
+h1 strong,
+h2 strong,
+h3 strong,
+h4 strong,
+h5 strong,
+h6 strong,
+h1 b,
+h2 b,
+h3 b,
+h4 b,
+h5 b,
+h6 b {
+  color: #dbbc7f !important;
+  font-weight: 900 !important;
+}
+
+/* Editor mode - bold inside headings */
+.cm-header-1 .cm-strong,
+.cm-header-2 .cm-strong,
+.cm-header-3 .cm-strong,
+.cm-header-4 .cm-strong,
+.cm-header-5 .cm-strong,
+.cm-header-6 .cm-strong {
+  color: #dbbc7f !important;
+}
+
+/* Italic text */
+.markdown-preview-view em,
+.cm-em {
+  color: #e69875;
+}
+
+/* Links - coral/red like list markers */
+.markdown-preview-view a,
+.cm-link,
+.cm-hmd-internal-link,
+.cm-url {
+  color: #e67e80 !important;
+}
+
+.markdown-preview-view a:hover {
+  color: #f08a8c !important;
+}
+
+/* Strikethrough text - muted gray-green */
+.markdown-preview-view del,
+.markdown-preview-view s,
+.cm-strikethrough {
+  color: #7a8478 !important;
+  text-decoration: line-through;
+  text-decoration-color: #7a8478;
+}
+
+/* Checkboxes - greenish when checked like Bear */
+input[type="checkbox"]:checked {
+  background-color: #a7c080;
+  border-color: #a7c080;
+}
+
+input[type="checkbox"] {
+  border-color: #5a6368;
+}
+
+/* Task list items */
+.markdown-preview-view .task-list-item-checkbox {
+  filter: none;
+}
+
+.markdown-preview-view .task-list-item-checkbox:checked {
+  background-color: #a7c080;
+  border-color: #a7c080;
+}
+
+/* Sidebar */
+.nav-file-title,
+.nav-folder-title {
+  color: #859289;
+}
+
+.nav-file-title:hover,
+.nav-folder-title:hover {
+  color: #d3c6aa;
+  background-color: #272e33;
+}
+
+.nav-file-title.is-active {
+  color: #dbbc7f;
+  background-color: #2f383e;
+  font-weight: 600;
+}
+
+/* File explorer icons */
+.nav-folder-collapse-indicator {
+  color: #859289;
+}
+
+/* Code blocks */
+.markdown-preview-view code,
+.cm-inline-code {
+  background-color: #1a1f22;
+  color: #a7c080;
+}
+
+.markdown-preview-view pre code {
+  background-color: #1a1f22;
+  color: #d3c6aa;
+}
+
+/* Blockquotes - Bear style */
+.markdown-preview-view blockquote {
+  border-left: 3px solid #e67e80;
+  background-color: transparent;
+  color: #d3c6aa;
+  padding-left: 16px;
+  margin-left: 0;
+  font-style: normal;
+}
+
+/* Blockquote in editor */
+.cm-quote {
+  color: #d3c6aa !important;
+}
+
+.cm-formatting-quote {
+  color: #e67e80 !important;
+}
+
+/* Tables */
+.markdown-preview-view th {
+  background-color: #272e33;
+  color: #dbbc7f;
+  font-weight: 600;
+}
+
+.markdown-preview-view table {
+  border-color: #3d484d;
+}
+
+/* Horizontal rules - thinner separator */
+.markdown-preview-view hr {
+  border: none;
+  border-top: 1px solid #3d484d;
+  margin: 2em 0;
+  opacity: 0.5;
+}
+
+.cm-line hr {
+  border-top: 1px solid #3d484d;
+}
+
+/* Tag styling */
+.tag {
+  background-color: #2f383e;
+  color: #d3c6aa;
+  border: none;
+}
+
+.tag:hover {
+  background-color: #3d484d;
+  color: #dbbc7f;
+}
+
+/* Search results highlight */
+.search-result-file-match {
+  background-color: rgba(219, 188, 127, 0.2);
+}
+
+/* Selection */
+::selection {
+  background-color: #3d4f5c;
+}
+
+/* Active line highlight - only show when focused */
+.cm-editor:not(.cm-focused) .cm-activeLine,
+.cm-editor:not(.cm-focused) .cm-active,
+.markdown-source-view:not(:focus-within) .cm-activeLine {
+  background-color: transparent !important;
+}
+
+/* Active line highlight in editor */
+.cm-active {
+  background-color: #272e33;
+}
+
+/* Scrollbar - Bear style (thicker) */
+::-webkit-scrollbar {
+  width: 12px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background-color: rgba(90, 99, 104, 0.6);
+  border-radius: 10px;
+  border: 3px solid transparent;
+  background-clip: padding-box;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background-color: rgba(90, 99, 104, 0.8);
+}
+
+/* Graph view colors */
+.theme-dark .graph-view.color-fill-tag {
+  color: #dbbc7f;
+}
+
+.theme-dark .graph-view.color-fill-attachment {
+  color: #e67e80;
+}
+
+.theme-dark .graph-view.color-fill-unresolved {
+  color: #7a8478;
+}
+
+/* List markers - coral/red color like Bear #E67E80 */
+/* MOST IMPORTANT: Global override for ALL bullets and numbers */
+body {
+  --list-marker-color: #e67e80;
+}
+
+/* Force bullet points to be coral/red */
+ul li::marker,
+ol li::marker {
+  color: #e67e80 !important;
+  font-weight: 600 !important;
+}
+
+/* Reading/Preview mode - aggressive targeting */
+.markdown-preview-view ul > li::marker,
+.markdown-preview-view ol > li::marker,
+.markdown-preview-view ul li::marker,
+.markdown-preview-view ol li::marker,
+.markdown-preview-view li::marker {
+  color: #e67e80 !important;
+  font-weight: 600 !important;
+}
+
+/* Editor mode - Live Preview (CM6) */
+.markdown-source-view.mod-cm6 .cm-formatting-list,
+.markdown-source-view.mod-cm6 .cm-formatting-list-ul,
+.markdown-source-view.mod-cm6 .cm-formatting-list-ol,
+.markdown-source-view.mod-cm6 .list-bullet {
+  color: #e67e80 !important;
+}
+
+/* All formatting list elements */
+.cm-formatting-list,
+.cm-formatting-list-ol,
+.cm-formatting-list-ul,
+span.cm-formatting-list,
+.cm-formatting.cm-formatting-list,
+.cm-formatting.cm-formatting-list-ul,
+.cm-formatting.cm-formatting-list-ol {
+  color: #e67e80 !important;
+}
+
+/* Legacy editor */
+.cm-s-obsidian span.cm-formatting-list,
+.HyperMD-list-line .cm-formatting-list {
+  color: #e67e80 !important;
+}
+
+/* Task list markers should stay transparent for checkboxes */
+.task-list-item::marker,
+.contains-task-list .task-list-item::marker {
+  color: transparent !important;
+}
+
+/* Slow cursor blink like Bear */
+.cm-cursor {
+  animation: blink-slow 1.2s ease-in-out infinite !important;
+}
+
+@keyframes blink-slow {
+  0%, 49% {
+    opacity: 1;
+  }
+  50%, 100% {
+    opacity: 0;
+  }
+}
+
+/* Native smooth scrolling - removed custom implementation to prevent jerk bug */
+/* Obsidian's native scrolling is already optimized */
+
+/* Bear-like text specifications */
+.markdown-preview-view,
+.markdown-source-view.mod-cm6 .cm-content {
+  line-height: 1.5em;
+  max-width: 48em;
+  margin: 0 auto;
+}
+
+/* Paragraph spacing */
+.markdown-preview-view p,
+.cm-line {
+  margin-bottom: 0em;
+  margin-top: 0em;
+}
+
+/* No paragraph indent */
+.markdown-preview-view p {
+  text-indent: 0em;
+}
+
+/* List spacing - MUCH MORE gap between marker and text like Bear */
+.markdown-preview-view ul,
+.markdown-preview-view ol {
+  padding-left: 2.5em;
+}
+
+.markdown-preview-view li {
+  padding-left: 1em;
+  margin-left: 0.5em;
+}
+
+/* Nested lists */
+.markdown-preview-view ul ul,
+.markdown-preview-view ol ol,
+.markdown-preview-view ul ol,
+.markdown-preview-view ol ul {
+  padding-left: 2.5em;
+}
+
+/* Editor mode list spacing */
+.markdown-source-view.mod-cm6 .HyperMD-list-line {
+  padding-left: 0;
+}
+
+.cm-line.HyperMD-list-line {
+  padding-left: 0;
+}
+
+/* Numbered lists - simple visual spacing (cursor gap is Obsidian limitation) */
+.markdown-source-view.mod-cm6 .cm-formatting-list-ol::after {
+  content: "" !important;
+  display: inline-block !important;
+  width: 0.3em !important;
+}
+
+/* Bullet lists - add spacing via margin on the bullet itself */
+.markdown-source-view.mod-cm6 .list-bullet {
+  margin-right: 0.5em !important;
+}
+
+/* Callouts - Bear aesthetic */
+.callout {
+  background-color: rgba(30, 35, 38, 0.4);
+  border: none;
+  border-left: 3px solid #dbbc7f;
+  border-radius: 4px;
+  padding: 12px 16px;
+  margin: 1em 0;
+}
+
+.callout-title {
+  color: #dbbc7f;
+  font-weight: 600;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.callout-content {
+  color: #d3c6aa;
+  padding-top: 8px;
+}
+
+/* Callout variants */
+.callout[data-callout="info"] {
+  border-left-color: #7fbbb3;
+}
+
+.callout[data-callout="info"] .callout-title {
+  color: #7fbbb3;
+}
+
+.callout[data-callout="warning"] {
+  border-left-color: #dbbc7f;
+}
+
+.callout[data-callout="warning"] .callout-title {
+  color: #dbbc7f;
+}
+
+.callout[data-callout="error"],
+.callout[data-callout="danger"] {
+  border-left-color: #e67e80;
+}
+
+.callout[data-callout="error"] .callout-title,
+.callout[data-callout="danger"] .callout-title {
+  color: #e67e80;
+}
+
+.callout[data-callout="success"],
+.callout[data-callout="check"] {
+  border-left-color: #a7c080;
+}
+
+.callout[data-callout="success"] .callout-title,
+.callout[data-callout="check"] .callout-title {
+  color: #a7c080;
+}
+
+.callout[data-callout="question"],
+.callout[data-callout="help"] {
+  border-left-color: #e69875;
+}
+
+.callout[data-callout="question"] .callout-title,
+.callout[data-callout="help"] .callout-title {
+  color: #e69875;
+}
+
+/* ==== FINAL OVERRIDES - Bear-like spacing and colors ==== */
+
+/* Heading spacing using ::after to create visual gap */
+.markdown-preview-view h1::after,
+.markdown-rendered h1::after {
+  content: "";
+  display: block;
+  height: 2em;
+}
+
+.markdown-preview-view h2::after,
+.markdown-rendered h2::after {
+  content: "";
+  display: block;
+  height: 1.5em;
+}
+
+.markdown-preview-view h3::after,
+.markdown-rendered h3::after {
+  content: "";
+  display: block;
+  height: 1.2em;
+}
+
+.markdown-preview-view h4::after,
+.markdown-preview-view h5::after,
+.markdown-preview-view h6::after,
+.markdown-rendered h4::after,
+.markdown-rendered h5::after,
+.markdown-rendered h6::after {
+  content: "";
+  display: block;
+  height: 1em;
+}
+
+/* FINAL override: Bold text in headings MUST be gold */
+.markdown-preview-view h1 > strong,
+.markdown-preview-view h2 > strong,
+.markdown-preview-view h3 > strong,
+.markdown-preview-view h4 > strong,
+.markdown-preview-view h5 > strong,
+.markdown-preview-view h6 > strong,
+.markdown-rendered h1 > strong,
+.markdown-rendered h2 > strong,
+.markdown-rendered h3 > strong,
+.markdown-rendered h4 > strong,
+.markdown-rendered h5 > strong,
+.markdown-rendered h6 > strong {
+  color: #dbbc7f !important;
+}
+
+/* ==== NUCLEAR OPTION - Force spacing and colors ==== */
+
+/* Try min-height approach for spacing */
+.markdown-preview-view h1,
+.markdown-preview-view h2,
+.markdown-preview-view h3 {
+  min-height: 4em !important;
+  padding-bottom: 2em !important;
+}
+
+.markdown-preview-view h4,
+.markdown-preview-view h5,
+.markdown-preview-view h6 {
+  min-height: 3em !important;
+  padding-bottom: 1.5em !important;
+}
+
+/* Force gold color on ANY strong/b inside headings with maximum specificity */
+h1 strong, h1 b,
+h2 strong, h2 b,
+h3 strong, h3 b,
+h4 strong, h4 b,
+h5 strong, h5 b,
+h6 strong, h6 b,
+.markdown-preview-view h1 strong,
+.markdown-preview-view h1 b,
+.markdown-preview-view h2 strong,
+.markdown-preview-view h2 b,
+.markdown-preview-view h3 strong,
+.markdown-preview-view h3 b,
+.markdown-preview-view h4 strong,
+.markdown-preview-view h4 b,
+.markdown-preview-view h5 strong,
+.markdown-preview-view h5 b,
+.markdown-preview-view h6 strong,
+.markdown-preview-view h6 b {
+  color: #dbbc7f !important;
+  font-weight: 900 !important;
+}
+
+/* ==== MOBILE HEADING SPACING ==== */
+
+/* Mobile-specific heading spacing */
+.is-mobile .markdown-source-view.mod-cm6 .HyperMD-header-1,
+.is-mobile .markdown-source-view.mod-cm6 .HyperMD-header-2,
+.is-mobile .markdown-source-view.mod-cm6 .HyperMD-header-3,
+.is-mobile .markdown-source-view.mod-cm6 .HyperMD-header-4,
+.is-mobile .markdown-source-view.mod-cm6 .HyperMD-header-5,
+.is-mobile .markdown-source-view.mod-cm6 .HyperMD-header-6 {
+  margin-bottom: 0.35em !important;
+  padding-bottom: 0.2em !important;
+}
+
+.is-mobile .cm-line.HyperMD-header {
+  margin-bottom: 0.3em !important;
+}
+
+/* Also try without .is-mobile for broader compatibility */
+.mobile-view .HyperMD-header,
+.is-phone .HyperMD-header,
+.is-tablet .HyperMD-header {
+  margin-bottom: 0.35em !important;
+  padding-bottom: 0.2em !important;
+}
+
+/* ==== LIVE PREVIEW MODE FIXES ==== */
+
+/* Bold text in headings for Live Preview (editor mode) */
+.markdown-source-view.mod-cm6 .cm-header.cm-strong,
+.markdown-source-view.mod-cm6 .cm-header-1.cm-strong,
+.markdown-source-view.mod-cm6 .cm-header-2.cm-strong,
+.markdown-source-view.mod-cm6 .cm-header-3.cm-strong,
+.markdown-source-view.mod-cm6 .cm-header-4.cm-strong,
+.markdown-source-view.mod-cm6 .cm-header-5.cm-strong,
+.markdown-source-view.mod-cm6 .cm-header-6.cm-strong,
+.cm-header.cm-strong,
+.cm-header-1.cm-strong,
+.cm-header-2.cm-strong,
+.cm-header-3.cm-strong,
+.cm-header-4.cm-strong,
+.cm-header-5.cm-strong,
+.cm-header-6.cm-strong {
+  color: #dbbc7f !important;
+}
+
+/* Heading line spacing in Live Preview - minimal, only adds small buffer */
+.markdown-source-view.mod-cm6 .HyperMD-header {
+  padding-bottom: 0.3em !important;
+}
+
+.markdown-source-view.mod-cm6 .HyperMD-header-1 {
+  padding-bottom: 0.4em !important;
+}
+
+.markdown-source-view.mod-cm6 .HyperMD-header-2 {
+  padding-bottom: 0.35em !important;
+}
+
+.markdown-source-view.mod-cm6 .HyperMD-header-3 {
+  padding-bottom: 0.3em !important;
+}
+
+/* ==== SIDEBAR AND TAB STYLING - Bear style ==== */
+
+/* Sidebar active/selected file - gold bold, NOT green */
+.nav-file-title.is-active,
+.nav-file-title.is-active .nav-file-title-content {
+  color: #dbbc7f !important;
+  font-weight: 600 !important;
+  background-color: transparent !important;
+}
+
+/* Remove any green accent on active files */
+.nav-file-title.is-active {
+  background-color: #272e33 !important;
+}
+
+/* Sidebar hover */
+.nav-file-title:hover,
+.nav-folder-title:hover {
+  color: #d3c6aa !important;
+  background-color: #272e33 !important;
+}
+
+/* Tab titles - Bear style */
+.workspace-tab-header-inner-title {
+  color: #859289 !important;
+  font-weight: 500 !important;
+}
+
+/* Active tab - gold color like Bear */
+.workspace-tab-header.is-active .workspace-tab-header-inner-title {
+  color: #dbbc7f !important;
+  font-weight: 600 !important;
+}
+
+/* Tab header background */
+.workspace-tab-header {
+  background-color: transparent !important;
+}
+
+.workspace-tab-header.is-active {
+  background-color: #272e33 !important;
+}
+
+/* Tab container */
+.workspace-tab-header-container {
+  background-color: #1e2326 !important;
+  border-bottom: 1px solid #3d484d !important;
+}
+
+/* Remove any green/accent color from tabs */
+.workspace-tab-header-inner {
+  color: inherit !important;
+}
+
+/* ==== CODE/MONOSPACE TEXT - same color as regular text ==== */
+
+/* Code blocks - use regular text color */
+.markdown-preview-view code,
+.markdown-preview-view pre code,
+.cm-inline-code,
+code,
+pre code {
+  color: #d3c6aa !important;
+}
+
+/* Code in editor */
+.cm-s-obsidian .cm-inline-code,
+.markdown-source-view.mod-cm6 .cm-inline-code {
+  color: #d3c6aa !important;
+}
+
+/* Fenced code blocks */
+.markdown-preview-view pre,
+.cm-s-obsidian pre.HyperMD-codeblock {
+  color: #d3c6aa !important;
+}
+
+/* Live Preview code blocks - force regular text color */
+.markdown-source-view.mod-cm6 .HyperMD-codeblock,
+.markdown-source-view.mod-cm6 .cm-line.HyperMD-codeblock,
+.markdown-source-view.mod-cm6 .HyperMD-codeblock .cm-line,
+.markdown-source-view.mod-cm6 .HyperMD-codeblock span,
+.HyperMD-codeblock,
+.HyperMD-codeblock-begin,
+.HyperMD-codeblock-end,
+.cm-hmd-codeblock {
+  color: #d3c6aa !important;
+}
+
+/* Code fence markers */
+.markdown-source-view.mod-cm6 .cm-formatting-code-block,
+.cm-formatting-code-block {
+  color: #d3c6aa !important;
+}
+
+/* Tab styling fix - clean Bear-style tabs */
+.workspace-tab-header {
+  border: none !important;
+  outline: none !important;
+  box-shadow: none !important;
+  border-radius: 0 !important;
+  background: transparent !important;
+}
+
+/* Separator between tabs - subtle divider for all tabs */
+.workspace-tab-header + .workspace-tab-header,
+.workspace-tab-header + .workspace-tab-header.is-active,
+.workspace-tab-header.is-active + .workspace-tab-header {
+  border-left: 1px solid #3d484d !important;
+}
+
+.workspace-tab-header-inner {
+  border: none !important;
+  outline: none !important;
+  border-radius: 0 !important;
+  background: transparent !important;
+}
+
+.workspace-tab-header.is-active {
+  border: none !important;
+  outline: none !important;
+  border-radius: 0 !important;
+  background: transparent !important;
+}
+
+.workspace-tab-header.is-active .workspace-tab-header-inner {
+  background: transparent !important;
+}
+
+/* Remove ALL pseudo-elements from tabs */
+.workspace-tab-header::after,
+.workspace-tab-header::before,
+.workspace-tab-header-inner::after,
+.workspace-tab-header-inner::before,
+.workspace-tab-header.is-active::after,
+.workspace-tab-header.is-active::before {
+  display: none !important;
+  content: none !important;
+}
+
+/* Tab container - clean separator line */
+.workspace-tab-header-container-inner {
+  border-radius: 0 !important;
+}
+
+.workspace-tab-header-container {
+  border-bottom: 1px solid #3d484d !important;
+}
+
+/* Remove tab background highlight box */
+.workspace-tab-header-inner-close-button,
+.workspace-tab-header-status-container {
+  background: transparent !important;
+}
+
+/* ==== SMOOTHER SCROLLING with slight weight (desktop only) ==== */
+body:not(.is-mobile) .markdown-preview-view,
+body:not(.is-mobile) .markdown-source-view.mod-cm6 .cm-scroller,
+body:not(.is-mobile) .cm-scroller {
+  scroll-behavior: smooth;
+}
+
+/* Deceleration for heavier feel (desktop only) */
+body:not(.is-mobile) * {
+  scroll-margin-top: 1em;
+  scroll-margin-bottom: 1em;
+}
+
+/* Disable smooth scroll on mobile */
+.is-mobile .markdown-preview-view,
+.is-mobile .markdown-source-view.mod-cm6 .cm-scroller,
+.is-mobile .cm-scroller {
+  scroll-behavior: auto !important;
+}
